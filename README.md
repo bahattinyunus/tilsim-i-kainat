@@ -784,3 +784,7 @@ Katkı ilkelerimiz ve standartlarımız için <a href="CONTRIBUTING.md">CONTRIBU
 ---
 
 > *"İnsan bir yolcudur. Sabavetten gençliğe, gençlikten ihtiyarlığa, ihtiyarlıktan kabre, kabirden haşre, haşirden ebed memleketine giden bir yolcudur."* (Mesnevî-i Nuriye)
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
